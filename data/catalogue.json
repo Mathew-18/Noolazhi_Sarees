@@ -1,0 +1,240 @@
+[
+  {
+    "slug": "madder-and-gold",
+    "name": "Madder & Gold",
+    "mood": "Occasion",
+    "tone": "Oxblood",
+    "image": "sample1",
+    "alt": "Folded oxblood saree edged with a fine gold border",
+    "description": "A narrow gold edge traces the deep red folds. Let that single bright line frame the shoulder, then echo its warmth with a small pair of earrings.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Madder",
+        "#761d28"
+      ],
+      [
+        "Parchment",
+        "#e4d8bb"
+      ],
+      [
+        "Antique gold",
+        "#ac8551"
+      ]
+    ],
+    "pairing": [
+      "Let the red lead",
+      "A parchment blouse softens the contrast for a daytime ceremony. For an evening look, pick a blouse close to the body colour and let the thin gold border catch the light."
+    ],
+    "drape": [
+      "Keep the edge visible",
+      "Bring the outer gold line to the front of the shoulder pleat. Check it again after sitting down so the narrow stripe stays visible."
+    ],
+    "guide": "borders"
+  },
+  {
+    "slug": "courtyard-check",
+    "name": "Courtyard Check",
+    "mood": "Everyday",
+    "tone": "Pistachio",
+    "image": "sample2",
+    "alt": "Pistachio green checked saree on a terracotta plinth",
+    "description": "Fine checks give the soft green field a sense of scale. A plain blouse picks up the darker line in the grid and keeps the pattern in focus.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Pistachio",
+        "#acb783"
+      ],
+      [
+        "Aubergine",
+        "#553442"
+      ],
+      [
+        "Chalk",
+        "#efe6d7"
+      ]
+    ],
+    "pairing": [
+      "Dress around the grid",
+      "Place an aubergine blouse beside the cloth. Step back until the individual checks merge and see whether the blouse still picks up their darker line."
+    ],
+    "drape": [
+      "Give the checks space",
+      "A broad shoulder fold keeps several squares together. With a very narrow pleat, the same grid reads as an almost solid green."
+    ],
+    "guide": "colours"
+  },
+  {
+    "slug": "midnight-line",
+    "name": "Midnight Line",
+    "mood": "Contemporary",
+    "tone": "Indigo",
+    "image": "sample3",
+    "alt": "Indigo saree with silver pinstripes on a limestone pedestal",
+    "description": "Slender silver lines draw the eye along the indigo drape. Try a clean shoulder pleat and one brushed-metal cuff to carry the line through.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Midnight",
+        "#182643"
+      ],
+      [
+        "Pewter",
+        "#888f99"
+      ],
+      [
+        "Mist",
+        "#d9dfdd"
+      ]
+    ],
+    "pairing": [
+      "Use silver in small doses",
+      "A grey blouse with a matte finish picks up the fine stripe. For a stronger silhouette, keep the blouse indigo and add a small silver stud."
+    ],
+    "drape": [
+      "Align one pinstripe",
+      "Lay the pallu flat before folding it. Use one continuous stripe as a guide across the shoulder, then check its line in a side mirror."
+    ],
+    "guide": "shoulder"
+  },
+  {
+    "slug": "lotus-copper",
+    "name": "Lotus & Copper",
+    "mood": "Occasion",
+    "tone": "Lotus pink",
+    "image": "lotus",
+    "alt": "Lotus-pink sari with a broad copper border on a teak rail",
+    "description": "Copper gives the pink a russet edge in side light. Show a little more of the border at the shoulder and keep the sleeve a single colour.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Lotus",
+        "#dc92a0"
+      ],
+      [
+        "Copper",
+        "#a8674e"
+      ],
+      [
+        "Rosewood",
+        "#69373f"
+      ]
+    ],
+    "pairing": [
+      "Soften the copper",
+      "Hold a rosewood blouse against the broad border in daylight. The darker rose gives the copper a quiet frame without adding another metallic surface."
+    ],
+    "drape": [
+      "Open the final fold",
+      "Leave a wider outer fold over the shoulder to show the transition from pink motifs to copper. A small pair of earrings leaves that junction visible."
+    ],
+    "guide": "borders"
+  },
+  {
+    "slug": "monsoon-slate",
+    "name": "Monsoon Slate",
+    "mood": "Everyday",
+    "tone": "Slate blue",
+    "image": "rain",
+    "alt": "Slate-blue sari with a pale narrow edge on a terracotta step",
+    "description": "The pale edge makes a fine outline against the grey-blue body. A matte blouse gives the soft surface room to show its texture.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Slate",
+        "#768892"
+      ],
+      [
+        "Ecru",
+        "#e4d9bd"
+      ],
+      [
+        "Clay",
+        "#ae7056"
+      ]
+    ],
+    "pairing": [
+      "Bring warmth to a cool blue",
+      "An ecru sleeve echoes the selvedge. A clay-coloured bag adds a warm note at hip level, away from the clean line at the shoulder."
+    ],
+    "drape": [
+      "Try a relaxed pallu",
+      "Fold loosely enough to keep a little air between the layers. If you will carry a shoulder bag, test its strap against the folds before setting out."
+    ],
+    "guide": "shoulder"
+  },
+  {
+    "slug": "night-garden",
+    "name": "Night Garden",
+    "mood": "Occasion",
+    "tone": "Bottle green",
+    "image": "night-garden",
+    "alt": "Deep green fabric scattered with tiny pale-gold leaf motifs",
+    "description": "Small leaf motifs leave generous spaces of deep green. Open the pallu across the shoulder so the pattern can be seen between the folds.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Bottle green",
+        "#24493b"
+      ],
+      [
+        "Old brass",
+        "#a7874f"
+      ],
+      [
+        "Cream",
+        "#e8dfc5"
+      ]
+    ],
+    "pairing": [
+      "Echo a single leaf",
+      "A plain deep-green blouse gives the leaf motifs space. Choose one softly polished brass accent, then look at the whole silhouette from across the room."
+    ],
+    "drape": [
+      "Show the spacing",
+      "A loosely opened pallu reveals the rhythm of the small motifs. Compare that with a pleated shoulder if you prefer just a few leaves in view."
+    ],
+    "guide": "colours"
+  },
+  {
+    "slug": "mulberry-shadow",
+    "name": "Mulberry Shadow",
+    "mood": "Contemporary",
+    "tone": "Mulberry",
+    "image": "mulberry",
+    "alt": "Tonal plum stripes with a copper edge over a stone cylinder",
+    "description": "The stripe appears as the cloth turns towards the light. Repeat the plum in a plain blouse, then pick up the warmer edge with a single copper-toned accessory.",
+    "sample": true,
+    "newArrival": false,
+    "palette": [
+      [
+        "Mulberry",
+        "#613445"
+      ],
+      [
+        "Copper",
+        "#ac765d"
+      ],
+      [
+        "Stone",
+        "#c9bfb3"
+      ]
+    ],
+    "pairing": [
+      "Follow the tonal stripe",
+      "In diffuse daylight the stripes look quiet. Turn the fabric slightly and look for the change in sheen before choosing between a plum and stone-coloured blouse."
+    ],
+    "drape": [
+      "Keep the outline clean",
+      "Use a broad shoulder pleat and bring the copper edge to the outside. Try a small structured bag whose shape leaves the vertical stripe uninterrupted."
+    ],
+    "guide": "shoulder"
+  }
+]
